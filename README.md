@@ -57,6 +57,21 @@ you are using the `VS Code Launchers`.
 Due to additional configurations, launch scripts are unavailable for 
 face match demo in Chapter-7.
 
+## AI Reading Companion Skill
+
+The optional [reading companion](web-authentication-companion/SKILL.md) currently covers **Chapter 1**. You can use it with a print book, an e-book, or just the sample code. No PDF upload is needed.
+
+Open the repository in an AI assistant that supports agent skills and ask it to use the `web-authentication-companion` folder. Local setup and verification require access to your computer. In a chat-only session, the assistant can walk you through the commands.
+
+**Try asking your assistant**
+
+- “Set up Chapter 1 on my computer using Python.”
+- “Help me understand the difference between cookies and sessions.”
+- “Quiz me on Chapter 1.”
+- “Save my progress so I can resume tomorrow.”
+
+To resume in a new chat, type `resume from:` and paste the saved summary.
+
 ## Security Implications
 
 We have shared the __root certificates and keys__ as part of this repository for 
